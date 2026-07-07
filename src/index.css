@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-script: "Alex Brush", cursive;
+
+  --color-brand-bg-primary: #f7f1e8;
+  --color-brand-bg-secondary: #efe5d6;
+  --color-brand-sage: #8fa58a;
+  --color-brand-forest: #5f735c;
+  --color-brand-text-dark: #3f3a35;
+  --color-brand-text-muted: #6f675f;
+  --color-brand-gold: #c6a76d;
+  --color-brand-warm-white: #fffaf3;
+}
+
+body {
+  background-color: #efe5d6;
+  color: #3f3a35;
+  font-family: var(--font-serif);
+}
+
+/* Animations and decorative items */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #c6a76d 0%, #a48143 50%, #c6a76d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.floral-overlay {
+  pointer-events: none;
+  background-image: url('/images/flower_banner.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.08;
+}

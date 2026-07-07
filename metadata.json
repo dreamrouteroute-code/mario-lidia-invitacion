@@ -1,0 +1,8 @@
+{
+  "name": "Invitación de Matrimonio",
+  "description": "Una elegante página web de invitación digital de matrimonio para Mario & Lidia, optimizada para celular en formato vertical con música, cuenta regresiva, mapas y confirmación por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
